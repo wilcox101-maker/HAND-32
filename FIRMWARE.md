@@ -34,10 +34,10 @@ If the TF slot CRC-fails, set SD to `SDMMC_FREQ_PROBING`.
 Windows argparse: **all flags before the command**. `build-img` takes **no** app names. Do not put `--no-networking` between `build-fw` and the app list.
 
 ```
-cd C:\Users\d.wilcox\HAND-32
+cd C:\Users\<you>\HAND-32
 git pull
-python hiletgo-ws2-ns4168\apply.py C:\Users\d.wilcox\retro-go
-cd C:\Users\d.wilcox\retro-go
+python hiletgo-ws2-ns4168\apply.py C:\Users\<you>\retro-go
+cd C:\Users\<you>\retro-go
 python rg_tool.py --target hiletgo-ws2-ns4168 clean
 python rg_tool.py --no-networking --target hiletgo-ws2-ns4168 build-fw launcher retro-core prboom-go gwenesis fmsx
 python rg_tool.py --no-networking --target hiletgo-ws2-ns4168 build-img
